@@ -1,13 +1,20 @@
 ﻿
 using AutoMapper;
-using EffCoreRElationships.DTOs;
+using SampleMapper.DTOs;
+using SampleMapper.Models;
 namespace SampleMapper.Profiles
 {
     public class AutoMapperProfile : Profile
     {
         public AutoMapperProfile()
         {
-            // Define your mappings here
+
+            CreateMap<Employee, ResponceDTO>();
+
+            // from db to client
+            CreateMap<Employee, ResponceDTO>();
+            // from client  to db
+            CreateMap<RequestDTO, Employee>();
         }
     }
 }
